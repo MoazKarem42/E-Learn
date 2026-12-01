@@ -1,0 +1,41 @@
+{
+  "common": {
+    "actions": {
+      "retry": "Try again",
+      "goHome": "Go back home",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "save": "Save",
+      "submit": "Submit",
+      "loading": "Loading..."
+    },
+    "states": {
+      "empty": "No items found",
+      "noData": "Nothing to display yet"
+    }
+  },
+  "validation": {
+    "required": "This field ({field}) is required",
+    "minLength": "Minimum length is {min} characters",
+    "maxLength": "Maximum length is {max} characters",
+    "invalidEmail": "Please enter a valid email address",
+    "invalidPhone": "Please enter a valid phone number",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "errors": {
+    "unexpected": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your internet connection.",
+    "timeout": "Request timed out. Please try again.",
+    "unauthorized": "Your session has expired. Please sign in again.",
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist or has been moved.",
+    "serverErrorTitle": "Something went wrong",
+    "serverErrorDescription": "An unexpected error occurred while loading this page."
+  },
+  "feedback": {
+    "loadingScreen": "Loading...",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "selectPlaceholder": "Select an option"
+  }
+}

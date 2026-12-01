@@ -1,0 +1,41 @@
+{
+  "common": {
+    "actions": {
+      "retry": "حاول مرة أخرى",
+      "goHome": "العودة إلى الرئيسية",
+      "cancel": "إلغاء",
+      "confirm": "تأكيد",
+      "save": "حفظ",
+      "submit": "إرسال",
+      "loading": "جاري التحميل..."
+    },
+    "states": {
+      "empty": "لا توجد عناصر",
+      "noData": "لا يوجد محتوى للعرض حالياً"
+    }
+  },
+  "validation": {
+    "required": "هذا الحقل ({field}) مطلوب",
+    "minLength": "الحد الأدنى للطول هو {min} أحرف",
+    "maxLength": "الحد الأقصى للطول هو {max} أحرف",
+    "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح",
+    "invalidPhone": "يرجى إدخال رقم هاتف صحيح",
+    "passwordMismatch": "كلمتا المرور غير متطابقتين"
+  },
+  "errors": {
+    "unexpected": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+    "network": "خطأ في الشبكة. يرجى التحقق من اتصالك بالإنترنت.",
+    "timeout": "انتهت مهلة الطلب. يرجى المحاولة مرة أخرى.",
+    "unauthorized": "انتهت صلاحية الجلسة. يرجى تسجيل الدخول مرة أخرى.",
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundDescription": "الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "serverErrorTitle": "حدث خطأ ما",
+    "serverErrorDescription": "حدث خطأ غير متوقع أثناء تحميل هذه الصفحة."
+  },
+  "feedback": {
+    "loadingScreen": "جاري التحميل...",
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+    "selectPlaceholder": "اختر خياراً"
+  }
+}
